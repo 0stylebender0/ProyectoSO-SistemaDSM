@@ -4,7 +4,7 @@
 # docs/remote.md antes de iniciar el nodo.
 [general]
 node_name=@NODE_NAME@
-memory_size=33554432
+memory_size=16384
 page_size=4096
 
 [network]
